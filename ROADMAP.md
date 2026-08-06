@@ -4,7 +4,8 @@ This roadmap describes the intended direction, not fixed release dates. Each sta
 
 ## 0.1 — Foundation
 
-- basic command-line interface;
+- basic command-line interface (in progress);
+- safe local file and directory copying (implemented);
 - human-readable configuration file;
 - source and destination definitions;
 - dry-run mode and clear error messages.
@@ -42,4 +43,3 @@ This roadmap describes the intended direction, not fixed release dates. Each sta
 - encryption;
 - notifications;
 - packaged installers for supported operating systems.
-

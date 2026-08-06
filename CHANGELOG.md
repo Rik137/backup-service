@@ -8,7 +8,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Added
 
+- Local `dsave <source> <destination>` command.
+- `--version` and `-h` command options.
+- Safe directory and file copying without implicit overwrites.
+- Tests for the initial copy operation.
 - Initial project structure.
 - English and Russian project documentation.
 - Development roadmap and Python package metadata.
-

@@ -2,11 +2,29 @@
 
 [English](README.md) | [Русский](README.ru.md)
 
-> Project status: planning / pre-alpha. BSaveUp does not perform backups yet.
+> Project status: pre-alpha. The current version performs only a safe local copy.
 
-BSaveUp is a scheduled backup utility that saves selected files and directories to one or multiple user-defined destinations.
+BSaveUp is a command-line backup utility for administrators. Its long-term goal is to save selected files and directories to one or multiple destinations, manually or on a schedule.
 
-The project is intended to make regular backups understandable for both home users and system administrators. Users will choose what to save, where to store it, and when the backup should run. BSaveUp will handle the routine work while keeping configuration explicit and portable.
+The command-line core is developed first. A graphical application for non-technical users may be created later as a separate project built on the same core.
+
+## Quick start
+
+No installation is required at this stage:
+
+```bash
+./dsave --version
+./dsave -h
+./dsave <source> <destination>
+```
+
+For example, this copies `Documents` to `/Volumes/Backup/Documents`:
+
+```bash
+./dsave ~/Documents /Volumes/Backup
+```
+
+The command creates the destination directory when needed. It refuses to overwrite an existing target.
 
 ## Planned principles
 
@@ -19,14 +37,15 @@ The project is intended to make regular backups understandable for both home use
 
 ## Current scope
 
-This repository currently contains only the initial Python project structure and documentation. The command-line interface and backup engine will be added gradually according to the [roadmap](ROADMAP.md).
+The first working command can copy one local file or directory to a local destination. Scheduling, archives, remote storage, versioned copies and restore are not implemented yet. They will be added gradually according to the [roadmap](ROADMAP.md).
 
 ## Project structure
 
 ```text
 bsaveup/
 ├── src/bsaveup/       # Python package
-├── tests/             # Tests will be added with functionality
+├── tests/             # Automated tests
+├── dsave              # Local command, no installation required
 ├── CHANGELOG.md       # Notable project changes
 ├── ROADMAP.md         # Planned development stages
 └── pyproject.toml     # Python project metadata

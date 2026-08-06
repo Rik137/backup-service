@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "bsaveup"
-version = "0.0.0"
-description = "A scheduled backup utility for user-selected files and destinations."
+version = "0.1.0.dev0"
+description = "A command-line backup utility for user-selected files and destinations."
 readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT"
@@ -28,6 +28,8 @@ Homepage = "https://github.com/Rick137c1990/bsaveup"
 Repository = "https://github.com/Rick137c1990/bsaveup"
 Issues = "https://github.com/Rick137c1990/bsaveup/issues"
 
+[project.scripts]
+dsave = "bsaveup.cli:main"
+
 [tool.setuptools.packages.find]
 where = ["src"]
-

@@ -1,0 +1,16 @@
+#!/usr/bin/env python3
+"""Run BSaveUp directly from a source checkout without installation."""
+
+from __future__ import annotations
+
+import sys
+from pathlib import Path
+
+
+PROJECT_ROOT = Path(__file__).resolve().parent
+sys.path.insert(0, str(PROJECT_ROOT / "src"))
+
+from bsaveup.cli import main  # noqa: E402
+
+
+raise SystemExit(main())
