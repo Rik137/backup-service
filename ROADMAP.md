@@ -14,6 +14,8 @@ This roadmap describes the intended direction, not fixed release dates. Each sta
 
 - back up selected files and directories;
 - create local archives;
+- explicitly update or replace an existing backup;
+- provide safe overwrite modes with confirmation, dry-run support and recovery where possible;
 - include/exclude rules;
 - basic integrity checks.
 
@@ -21,6 +23,8 @@ This roadmap describes the intended direction, not fixed release dates. Each sta
 
 - scheduled backup jobs;
 - manual execution;
+- watched folders: automatically save new or changed files placed in a configured directory;
+- configurable delay and duplicate-event handling for watched folders;
 - run history and logs;
 - missed-run handling.
 
@@ -37,9 +41,19 @@ This roadmap describes the intended direction, not fixed release dates. Each sta
 - guided restore;
 - retention policies and safe cleanup.
 
+## 0.6 — Distribution and platform support
+
+- publish the Python package and `dsave` command on PyPI;
+- provide documented installation and upgrade commands;
+- support Linux and macOS;
+- add Windows support;
+- test supported operating systems automatically before releases;
+- prepare native packages or installers where useful.
+
 ## Later ideas
 
 - WebDAV, SFTP and S3-compatible storage;
 - encryption;
 - notifications;
-- packaged installers for supported operating systems.
+- an optional graphical interface for non-technical users;
+- keep the graphical interface separate from the reusable command-line core.
